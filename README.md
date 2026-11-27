@@ -15,6 +15,10 @@ analysis zone, SOM and well calibration, and both are scored leave-one-well-out.
 | Scoring | leave-one-well-out | identical |
 | Output | facies, confidence and P(oil sand) SEG-Y volumes | identical |
 
+**Example data** (public, UK Central North Sea): an 18° partial stack, the Paleocene interval from the top of the
+Balder Formation (earliest Eocene) to the top of the Maureen Formation (early Paleocene) at about 2.1–2.45 s TWT,
+and five vertical wells with upscaled lithofluid-facies logs.
+
 ## Video walkthrough
 
 An 8-minute animated walkthrough of both workflows on the example data: attributes and their selection, the NCS

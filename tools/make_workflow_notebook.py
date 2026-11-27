@@ -52,8 +52,8 @@ VERTICAL_WELLS = ["Echo 1", "Echo 2", "Echo 3", "App. 3", "App. 4"]  # only vert
                                                                  # well on one trace, from the LAS X/Y
 FACIES_CURVE = "elastic_lithofluid_facies_upscaled"              # seismic-scale facies curve used for scoring
 RAW_FACIES_CURVE = "elastic_lithofluid_facies"                   # raw curve, shown for context only
-TOP_HORIZON = DATA / "Horizons" / "Balder.txt"                   # analysis zone: top ...
-BASE_HORIZON = DATA / "Horizons" / "MAURT.txt"                   # ... and base
+TOP_HORIZON = DATA / "Horizons" / "Balder.txt"                   # analysis zone: top Balder Formation (earliest Eocene) ...
+BASE_HORIZON = DATA / "Horizons" / "MAURT.txt"                   # ... to top Maureen Formation (early Paleocene)
 FACIES_NAMES = {1: "Brine sand", 2: "Soft shale", 3: "Shale", 4: "Oil sand", 7: "Tuff", 8: "Overburden",
                 10: "Carbonaceous"}
 FACIES_COLOURS = {1: "#f2d03b", 2: "#9a8c6a", 3: "#7a7a7a", 4: "#2e9e47", 7: "#b07cc6", 8: "#3d3d3d",
@@ -87,7 +87,10 @@ np.random.seed(SEED)
 # =====================================================================================================
 md(r"""
 ## 2 · Seismic and analysis zone
-Both workflows use the same seismic volume and the same zone: the samples between the top and base horizons.
+Both workflows use the same seismic volume and the same zone: the samples between the top and base horizons. In the
+example data that is the Paleocene interval from the top of the Balder Formation (earliest Eocene) down to the top
+of the Maureen Formation (early Paleocene), at about 2.1–2.45 s two-way time and 200–290 ms thick. The tuff facies
+in the well logs comes from the tuffaceous Balder Formation.
 """)
 code(r"""
 with som2.timer("load seismic"):
