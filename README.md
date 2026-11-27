@@ -24,7 +24,7 @@ and five vertical wells with upscaled lithofluid-facies logs.
 An 8-minute animated walkthrough of both workflows on the example data: attributes and their selection, the NCS
 embedding, the two SOMs, well calibration and the blind test.
 
-https://github.com/user-attachments/assets/a53bd788-4a03-4b39-8bfa-a1b82f512988
+https://github.com/user-attachments/assets/fc9a4e32-98c4-449d-bb68-c04e234bd061
 
 ## Files
 
