@@ -832,13 +832,13 @@ md(r"""
 An 8-minute animated walkthrough of both workflows on this data: attributes and their selection, the NCS
 embedding, the two SOMs, well calibration and the blind test.
 
-[![Video: from SOM 1.0 to SOM 2.0](https://raw.githubusercontent.com/fergusrssmith/SOM2.0/main/media/SOM_1_to_2_thumb.png)](https://github.com/fergusrssmith/SOM2.0/blob/main/media/SOM_1_to_2.mp4)
+[Watch the video: from SOM 1.0 to SOM 2.0](https://github.com/user-attachments/assets/fc9a4e32-98c4-449d-bb68-c04e234bd061)
 
-Click the image to open it on GitHub, or run the next cell to play it here (Colab or Jupyter).
+Or run the next cell to play it here (Colab or Jupyter).
 """)
 code(r"""
 from IPython.display import Video
-Video("https://raw.githubusercontent.com/fergusrssmith/SOM2.0/main/media/SOM_1_to_2.mp4", width=960)
+Video("https://github.com/user-attachments/assets/fc9a4e32-98c4-449d-bb68-c04e234bd061", width=960)
 """)
 code(r"""
 print({k: round(v, 1) for k, v in som2.TIMINGS.items()})

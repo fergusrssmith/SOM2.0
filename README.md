@@ -41,7 +41,6 @@ https://github.com/user-attachments/assets/fc9a4e32-98c4-449d-bb68-c04e234bd061
   wells, horizon slices, SOM hit maps, U-matrices and component planes, node calibration views, and confusion matrices.
 - [`tools/make_workflow_notebook.py`](tools/make_workflow_notebook.py): regenerates the notebook.
 - [`requirements.txt`](requirements.txt): Python packages.
-- [`media/`](media): the walkthrough video and its thumbnail.
 
 ## Inputs (kept locally; no data in this repo)
 
